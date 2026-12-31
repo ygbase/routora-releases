@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/routora-lockup-horizontal.svg" alt="Routora" height="72" />
+</p>
+
 # Routora 客户端发布中心
 
 Routora 2.0 是一款专注稳定与低延迟的跨境网络加速客户端，采用统一 `sing-box` 内核，内置 **Hysteria2 主线路** 与 **VLESS REALITY 备用线路** 自动容灾切换，支持打开即用的 15 分钟体验与全平台原生客户端。
